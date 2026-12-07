@@ -12,7 +12,7 @@
 		"format:fix": "biome format --fix"
 	},
 	"devDependencies": {
-		"@babylonjs/core": "9.31.2",
+		"@babylonjs/core": "9.38.1",
 		"@biomejs/biome": "2.6.9",
 		"typescript": "7.0.2",
 		"vite": "8.4.0"
