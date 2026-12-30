@@ -23,6 +23,10 @@ Run `npm run build:analyze` to build with source maps and write a [Sonda](https:
 
 For every pull request, `.github/workflows/bundle-report.yml` creates the same report with [bundle-report-action](https://github.com/axeljaeger/bundle-report-action). A comment on the pull request shows the sizes, the changes compared to the target branch and a link to the report. The report is also in the **Artifacts** tab of the pull request, once you enable **Pull Request Artifacts** in the feature preview of your GitHub account.
 
+## Browser test
+
+`npm run test:e2e` builds the app, opens it in a real browser and checks that the 3D scene appears. Before the first run, install the browser with `npx playwright install chromium`. The same test runs for every pull request and before every deployment.
+
 ## Deployment to github pages
 
 The repository is prepared to build and publish to github-pages on every push to the default branch. Other branches are only built.
@@ -35,6 +39,8 @@ If you want to publish only on release, change the trigger in the workflow file 
 ## Automatic dependency upgrades
 
 The repository is prepared to have [dependabot](https://github.com/dependabot) automatically create pull requests for outdated dependencies.
+
+In your own project, updates are not merged automatically. To let `.github/workflows/pull-request.yml` merge minor and patch updates as soon as all workflows succeed, open **Settings** → **Secrets and variables** → **Actions** → **Variables** and create the variable `DEPENDABOT_AUTO_MERGE` with the value `true`.
 
 ## Related work:
 
