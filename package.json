@@ -6,6 +6,7 @@
 	"scripts": {
 		"dev": "vite",
 		"build": "tsc && vite build",
+		"build:analyze": "tsc && vite build --mode analyze",
 		"preview": "vite preview",
 		"lint": "biome lint",
 		"format": "biome format",
@@ -14,6 +15,7 @@
 	"devDependencies": {
 		"@babylonjs/core": "9.40.0",
 		"@biomejs/biome": "2.6.12",
+		"sonda": "0.15.0",
 		"typescript": "7.1.2",
 		"vite": "8.4.6"
 	}
