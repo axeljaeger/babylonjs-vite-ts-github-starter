@@ -21,7 +21,7 @@ The dev server is only reachable from your own machine. To open the app on anoth
 
 Run `npm run build:analyze` to build with source maps and write a [Sonda](https://sonda.dev/) report to `dist/bundle-report.html`.
 
-For every pull request, `.github/workflows/bundle-report.yml` creates the same report. A comment on the pull request shows the sizes, the changes compared to the target branch and a link to the report. The report is also in the **Artifacts** tab of the pull request, once you enable **Pull Request Artifacts** in the feature preview of your GitHub account.
+For every pull request, `.github/workflows/bundle-report.yml` creates the same report with [bundle-report-action](https://github.com/axeljaeger/bundle-report-action). A comment on the pull request shows the sizes, the changes compared to the target branch and a link to the report. The report is also in the **Artifacts** tab of the pull request, once you enable **Pull Request Artifacts** in the feature preview of your GitHub account.
 
 ## Deployment to github pages
 
