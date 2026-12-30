@@ -1,32 +1,22 @@
 {
-	"name": "BabylonJS Vite TypeScript Starter",
-	"image": "mcr.microsoft.com/devcontainers/javascript-node:22-bookworm",
-	"features": {
-		"ghcr.io/devcontainers/features/github-cli:1": {}
-	},
-	"customizations": {
-		"codespaces": {
-			"openFiles": ["README.md", "src/main.ts"]
-		},
-		"vscode": {
-			"extensions": ["biomejs.biome"],
-			"settings": {
-				"editor.formatOnSave": true,
-				"editor.defaultFormatter": "biomejs.biome",
-				"editor.codeActionsOnSave": {
-					"source.organizeImports": "explicit"
-				}
-			}
-		}
-	},
-	"forwardPorts": [3000],
-	"postCreateCommand": "npm ci",
-	"postStartCommand": "npm run dev -- --host 127.0.0.1",
-	"portsAttributes": {
-		"3000": {
-			"label": "Vite dev server",
-			"onAutoForward": "openPreview"
-		}
-	},
-	"remoteUser": "node"
+  "name": "BabylonJS Vite TypeScript Starter",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:24",
+  "customizations": {
+    "codespaces": {
+      "openFiles": ["README.md", "src/main.ts"]
+    },
+    "vscode": {
+      "extensions": ["biomejs.biome"]
+    }
+  },
+  "forwardPorts": [5173],
+  "postCreateCommand": "npm ci",
+  "postStartCommand": "npm run dev -- --host 127.0.0.1",
+  "portsAttributes": {
+    "5173": {
+      "label": "Dev server",
+      "onAutoForward": "openPreview"
+    }
+  },
+  "remoteUser": "node"
 }
