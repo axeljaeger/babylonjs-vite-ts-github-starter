@@ -111,7 +111,7 @@ babylonjs-vite-ts-github-starter/
 
 The 3D scene lives in the function `createBabylonScene` in `src/babylon-scene.ts`. It includes:
 
-- A FreeCamera for navigation
+- An ArcRotateCamera that orbits the sphere
 - HemisphericLight for illumination
 - A sphere with a material
 - A ground plane
