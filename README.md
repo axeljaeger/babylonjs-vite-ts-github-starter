@@ -17,6 +17,12 @@ Run `npm install` and `npm run dev`, then open `http://localhost:3000`.
 
 The dev server is only reachable from your own machine. To open the app on another device in a network you trust, run `npm run dev -- --host`.
 
+## Bundle size report
+
+Run `npm run build:analyze` to build with source maps and write a [Sonda](https://sonda.dev/) report to `dist/bundle-report.html`.
+
+For every pull request, `.github/workflows/bundle-report.yml` creates the same report. To open it, follow the link in the summary of the **Bundle report** workflow run.
+
 ## Deployment to github pages
 
 The repository is prepared to build and publish to github-pages on every push to the default branch. Other branches are only built.
