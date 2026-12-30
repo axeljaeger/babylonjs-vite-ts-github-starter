@@ -1,6 +1,6 @@
 # babylonjs-vite-ts-github-starter
 
-Starter for BabylonsJS, Vite, Typescript and Github
+Starter for BabylonJS, Vite, Typescript and Github
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://github.com/codespaces/new?repo=axeljaeger/babylonjs-vite-ts-github-starter)
 
@@ -11,10 +11,18 @@ Starter for BabylonsJS, Vite, Typescript and Github
 - Adopt project name in `package.json` and `package-lock.json`:
 - Search for `babylonjs-vite-ts-github-starter` and replace it with your package name.
 
+## Development server
+
+Run `npm install` and `npm run dev`, then open `http://localhost:3000`.
+
+The dev server is only reachable from your own machine. To open the app on another device in a network you trust, run `npm run dev -- --host`.
+
 ## Deployment to github pages
 
-The repository is prepared to build and publish to github-pages on every commit.
-You have to enable github pages in your project:
+The repository is prepared to build and publish to github-pages on every push to the default branch. Other branches are only built.
+You have to enable github pages in your project: Open **Settings** → **Pages** and select **GitHub Actions** as the source.
+
+The build uses relative paths, so it works for any repository name.
 
 If you want to publish only on release, change the trigger in the workflow file `publish-to-pages.yml`.
 
@@ -26,5 +34,5 @@ The repository is prepared to have [dependabot](https://github.com/dependabot) a
 
 - https://github.com/paganaye/babylonjs-vite-boilerplate
   This repository is more opinionated compared to papaganaye's work:
-  - Change to babylon playground code to use the three-shakeable imports.
+  - Change to babylon playground code to use the tree-shakeable imports.
   - Prepare github infrastructure: Deploy to github-pages and using dependabot.
